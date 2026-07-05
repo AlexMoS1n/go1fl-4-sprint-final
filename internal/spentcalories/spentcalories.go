@@ -40,7 +40,7 @@ func parseTraining(data string) (int, string, time.Duration, error) {
 
 	timeRun, err := time.ParseDuration(strings.TrimSpace(activityKit[len(activityKit)-1]))
 	if err != nil {
-		return 0, "", 0, fmt.Errorf("Не удается получить временя активности: %w", err)
+		return 0, "", 0, fmt.Errorf("Не удается получить время активности: %w", err)
 	}
 
 	if timeRun <= 0 {
